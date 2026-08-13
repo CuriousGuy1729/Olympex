@@ -1,0 +1,4 @@
+npm i -g vercel
+vercel                      # deploys straight from this folder
+vercel env add DATABASE_URL # paste a free Postgres URL (neon.tech)
+vercel --prod               # done — live site, no git, no migrations
